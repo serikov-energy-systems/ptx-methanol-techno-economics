@@ -1,0 +1,85 @@
+{
+ "best_design": {
+  "design": 6,
+  "feasible": true,
+  "electrolyser_mw": 126.04,
+  "reactor_t_per_h": 12.5,
+  "storage_kg": 0.0,
+  "production_t": 85000.003,
+  "electricity_mwh": 903119.5370000001,
+  "avg_price_paid": 62.67468170495352,
+  "capex_eur": 271248000.0,
+  "annualised_capex": 325.0259642798124,
+  "fixed_om": 95.73458485642642,
+  "co2_and_water": 90.87629705255515,
+  "electricity": 665.914441473608,
+  "lcom_eur_per_t": 1177.551287662402
+ },
+ "baseload_design": {
+  "design": 0,
+  "feasible": true,
+  "electrolyser_mw": 97.81,
+  "reactor_t_per_h": 9.7,
+  "storage_kg": 0.0,
+  "production_t": 85000.003,
+  "electricity_mwh": 903119.5370000001,
+  "avg_price_paid": 77.86709823441679,
+  "capex_eur": 219135342.8679488,
+  "annualised_capex": 262.5813872302925,
+  "fixed_om": 77.34188298838606,
+  "co2_and_water": 90.87629705255515,
+  "electricity": 827.3328849764866,
+  "lcom_eur_per_t": 1258.13245224772
+ },
+ "designs": 18,
+ "infeasible": 0,
+ "mip_gap_max": 0.002,
+ "non_optimal_blocks": 0,
+ "blocks": 216,
+ "sensitivity_lcom_eur_per_t": {
+  "electrolyser capex 600": {
+   "baseload": 1185.305360916955,
+   "best_flexible": 1083.7047833036486
+  },
+  "electrolyser capex 1500": {
+   "baseload": 1349.166316411177,
+   "best_flexible": 1294.8594181108438
+  },
+  "discount rate 5%": {
+   "baseload": 1202.421491323688,
+   "best_flexible": 1108.5916824661372
+  },
+  "discount rate 10%": {
+   "baseload": 1298.3693501846933,
+   "best_flexible": 1227.3569372156323
+  },
+  "CO2 0 EUR/t": {
+   "baseload": 1170.0833605422545,
+   "best_flexible": 1089.5021959569362
+  },
+  "CO2 150 EUR/t": {
+   "baseload": 1390.206089805919,
+   "best_flexible": 1309.6249252206005
+  },
+  "electricity +50 EUR/MWh (grid charges)": {
+   "baseload": 1789.3792199684228,
+   "best_flexible": 1708.7980553831044
+  },
+  "electricity +100 EUR/MWh": {
+   "baseload": 2320.625987689125,
+   "best_flexible": 2240.044823103807
+  },
+  "prices 2023": {
+   "baseload": 1439.0683533245785,
+   "best_flexible": 1362.7595756374249
+  },
+  "prices 2025": {
+   "baseload": 1374.6047564562311,
+   "best_flexible": 1286.5865055969537
+  },
+  "prices 2024 (base)": {
+   "baseload": 1258.13245224772,
+   "best_flexible": 1177.551287662402
+  }
+ }
+}

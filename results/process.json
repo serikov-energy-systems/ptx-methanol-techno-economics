@@ -1,0 +1,64 @@
+{
+ "balances": {
+  "methanol_per_kmol_co2": 0.9359405300751373,
+  "carbon_to_methanol": 0.9359405300751373,
+  "co2_t_per_t": 1.467484861757762,
+  "h2_kg_per_t": 201.67121370426378,
+  "water_t_per_t": 0.5654410694178836,
+  "purge_kmol_per_kmol_co2": 0.2505156522492672,
+  "iterations": 181,
+  "element_balance": {
+   "C": 2.275557520192706e-11,
+   "H": 1.3698819856244882e-10,
+   "O": 4.351652371781256e-11
+  },
+  "kwh_electrolysis_per_t": 10083.56068521319,
+  "kwh_compression_per_t": 259.68834439545975,
+  "kwh_compression_parts_per_t": {
+   "h2": 92.54062945590503,
+   "co2": 137.6037111408914,
+   "recycle": 29.544003798663304
+  },
+  "kwh_el_total_per_t": 10343.249029608649,
+  "heat_kwh_per_t": {
+   "reaction_released": 507.7575625755039,
+   "feed_preheat": 1023.1889523443201,
+   "effluent_cooling": 945.6187240035109,
+   "condensation": 672.2308811620618,
+   "reboiler": 672.2595337385115
+  },
+  "external_heat_kwh_per_t_if_reaction_heat_reused": 1187.6909235073276,
+  "lhv_kwh_per_t": 5537.531863481071,
+  "efficiency_lhv_over_electricity": 0.5353764419312828,
+  "reactor_co2_conversion_per_pass": 0.24341748023348408,
+  "recycle_ratio": 3.0688167400535225
+ },
+ "pinch_dtmin10": {
+  "hot_available_kwh_per_t": 2076.074758388512,
+  "cold_demand_kwh_per_t": 1695.4484860828316,
+  "min_hot_utility_kwh_per_t": 281.6867010899498,
+  "min_cold_utility_kwh_per_t": 662.3129733956298,
+  "heat_recovered_kwh_per_t": 1413.7617849928818,
+  "share_of_cold_demand_recovered": 0.8338571160361472,
+  "pinch_shifted_k": 345.0,
+  "dt_min": 10.0
+ },
+ "pinch_dtmin20": {
+  "hot_available_kwh_per_t": 2076.074758388512,
+  "cold_demand_kwh_per_t": 1695.4484860828316,
+  "min_hot_utility_kwh_per_t": 330.40998453491727,
+  "min_cold_utility_kwh_per_t": 711.0362568405974,
+  "heat_recovered_kwh_per_t": 1365.0385015479142,
+  "share_of_cold_demand_recovered": 0.8051194198779242,
+  "pinch_shifted_k": 340.0,
+  "dt_min": 20.0
+ },
+ "reaction_enthalpy_kj_per_kmol": {
+  "methanol": -49255.71886800888,
+  "rwgs": 41153.76626904978
+ },
+ "reaction_enthalpy_at_reactor_kj_per_kmol": {
+  "methanol": -58784.77520542487,
+  "rwgs": 39609.01236842645
+ }
+}

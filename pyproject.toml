@@ -1,0 +1,20 @@
+[project]
+name = "ptx"
+version = "0.1.0"
+description = "Power-to-methanol: process balances, pinch analysis, techno-economics and hourly dispatch under electricity prices"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "scipy>=1.13", "pandas>=2.2", "matplotlib>=3.9", "cantera>=3.1", "CoolProp>=6.6"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
