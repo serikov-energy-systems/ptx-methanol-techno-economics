@@ -56,7 +56,7 @@ The pinch lies at about 345 K (shifted). The remaining heat is supplied as elect
 
 - **Capital cost (assumed):** electrolyser 1,000 EUR/kW; synthesis, distillation and compression 100 MEUR at 12.5 t/h of methanol with a scale
   exponent of 0.65; hydrogen storage 500 EUR/kg; 20% indirect cost; fixed operation and maintenance 3% of the capital cost a year; annuity at
-  8% over 20 years. **Operating cost (assumed):** CO2 60 EUR/t, water 5 EUR/t.
+  8% over 20 years. **Operating cost (assumed):** biogenic CO2 60 EUR/t, water 5 EUR/t.
 - **Electricity:** hourly day-ahead price DE-LU (SMARD, copy in `data/prices_de_2023_2025.csv`) with no grid charges or levies unless stated.
 - **Dispatch:** a mixed-integer program per month (HiGHS): electrolyser power, methanol output and hydrogen stock every hour, on and off
   of electrolyser (minimum load 10%) and reactor (minimum load 30%), a monthly share of an annual production target of 85,000 t, and a hydrogen
@@ -119,3 +119,5 @@ pip install -e ".[test]"          # CoolProp and Cantera are installed with the 
 python scripts/run_study.py process dispatch other_years report     # under an hour on 8 cores, mostly the dispatch
 pytest
 ```
+
+Code: MIT licence. Data keep the licences of their sources.
